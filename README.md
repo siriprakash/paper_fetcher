@@ -1,4 +1,4 @@
-# Research Paper Digest - 2026.12.03
+# Research Paper Digest - 2026.12.04
 
 This document summarizes recent research papers based on your specified keywords.
 
@@ -13,6 +13,18 @@ This document summarizes recent research papers based on your specified keywords
 
 | Title | Authors | Source | Published | Link |
 | --- | --- | --- | --- | --- |
+| The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun | Akshara Viswanathan, Madeleine McKenzie | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.06268v1) |
+| EDGE: The emergence of the plateau and scatter in the stellar mass-metallicity relation | Astha Chaturvedi, Justin I. Read, Ethan Taylor, N. E. D. Noël, A. M. Senkevich, D. Erkal, Stacy Y. Kim, Oscar Agertz, Emily I. Gray, Martin P. Rey, Oliver Newton, Matthew D. A. Orkney, Andrew Pontzen, Eric P. Andersson, Corentin Cadiou | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.05907v1) |
+| Cosmic birefringence from oscillating dark matter without washout | Iman Motie | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.05577v1) |
+| Reconstructing the Milky Way's dark matter halo from local dark matter experiments | Luis Noah Hilgenberg, Joerg Jaeckel, Rohan Kulkarni | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.05283v1) |
+| Degenerate Parametric Amplification in a Superconducting Millimeter-Wave Nanowire Resonator | Mohammad Farhan Rawnak, Debadri Das, Kevin Multani, Amir H. Safavi-Naeini, Emilio Nanni | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.05234v1) |
+| Slow modulation of pulsar timing signals from interacting ultralight dark matter fields | Doyoung Kim, Yechan Kim, Hye-Sung Lee | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.05035v1) |
+| Search for galactic $^{23}$Na axions via resonant absorption in the NEON NaI(Tl) detector | Seo Hyun Lee, Sungjin Cho, Eunju Jeon, Jinyu Kim, Kyungwon Kim, Sung Hyun Kim, Sun Kee Kim, Yeongduk Kim, Young Ju Ko, Byoung-Cheol Koh, Chang Hyon Ha, In Soo Lee, Hyun Su Lee, Jaison Lee, Yoomin Oh, Kihong Park, Héloïse Pimbert, Gyun Ho Yu, Kyu Jung Bae, Sedong Shin, Seokhoon Yun | arXiv | 2026-12-03 | [Link](http://arxiv.org/abs/2612.04861v1) |
+| Gravitational ringdown of slowly rotating black holes in matter halos: Fluid response, redshift and parity splitting | Kyriakos Destounis | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.04500v1) |
+| Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter | Rouzbeh Rouzbehi, Min Sub Lee, Jeong Han Kim, Kyoungchul Kong, Jong-Chul Park | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.04498v1) |
+| Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature | Junyi Cheng, Huangyu Xiao | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.04501v1) |
+| Primordial Black Holes and Fading Dark Sector in the DESI Era | Luis A. Anchordoqui, Dieter Lüst | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.04496v1) |
+| Did a parent dwarf galaxy produce the spur and cocoon in the accreted globular cluster stream GD-1? | Brigette Segovia, Monica Valluri, Yingtian Chen | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.04488v1) |
 | Agentic program search for primordial black hole models in single-field inflation | Ze-Yu Peng, Qing-Yu Lan, Zhan-He Wang, Gen Ye, Jun Zhang, Yun-Song Piao | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.03968v1) |
 | Phase Transitions and Gravitational Waves from Breaking a Non-Abelian Dark Symmetry | Joern Kersten, Juhoon Son, Liliana Velasco-Sevilla | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.03636v1) |
 | Comb-referenced co-resonant ring-cavity polarimetry with squeezed-light readout for ultralight axion dark matter | Tai Hyun Yoon, Eunil Won | arXiv | 2026-12-02 | [Link](http://arxiv.org/abs/2612.03367v1) |
@@ -301,16 +313,4 @@ This document summarizes recent research papers based on your specified keywords
 | Thermodynamic, Optical, and Wave Signatures of Charged Letelier AdS Black Holes with PFDM and Quintessence | B. Eslam Panah, S. Gurtas Dogan, A. Guvendi, O. Mustafa | arXiv | 2026-11-07 | [Link](http://arxiv.org/abs/2611.10942v1) |
 | Self-bound quantum dark fermion stars: saturation, a coupling-capped maximum mass, and tidal signatures of a vector dark sector | Ilidio Lopes | arXiv | 2026-11-07 | [Link](http://arxiv.org/abs/2611.10662v1) |
 | $B\to$ invisible decays as probes of light new physics | Martín Novoa-Brunet | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.10218v1) |
-| Real Intermediate States in Dark Matter Freeze-In from First Principles: Single Mediator | Jannis Brirup, Adrian Finke, Michael Klasen, Luca Paolo Wiggering | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.10204v1) |
-| Lessons from double-plane lenses for galaxy profiles, the Hubble tension, and the mass-sheet degeneracy | Daniel P. Johnson, Martin Millon, Pierre Fleury, Giacomo Queirolo, Tian Li, Wolfgang J. R. Enzi, Daniel J. Ballard, Duncan Bowden, Thomas E. Collett, Daniel Gilman | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09856v1) |
-| The AIDA-TNG project: Galactic bar pattern speeds in self-interacting dark matter | Asiyeh Habibi, Mahmood Roshan, Giulia Despali, Mark Vogelsberger, Amir Ghari, Lauro Moscardini | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09852v1) |
-| Uncovering TeV-scale dark matter with Z-fusion at a muon collider | Anindya Datta, Jayita Lahiri, Biswarup Mukhopadhyaya | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09775v1) |
-| Gravitational Production of Non-minimally Coupled Vector Dark Matter in Warm Inflation | Phongsakorn Sereewat | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.10090v1) |
-| Advances in High-Precision Astrometry for Exoplanet Detection for Astrometric Missions | Fabien Malbet, Jerôme Amiaux, Florence Ardellier-Desages, Eric Doumayrou, Pierre-Antoine Frugier, Pierre-Olivier Lagage, Alain Léger, Manon Lizzana, Jérôme Martignac, Julien Michelot, Fabrice Pancher, Thibault Pichon, Samuel Ronayette, Hugo Rousset, Sebastien Soler, Eric Thiébaut | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09657v1) |
-| Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse | Frank C. van den Bosch, Yarone M. Tokayer | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09546v1) |
-| Violent relaxation redux | Michael L. Nastac, Yonadav Barry Ginat, Robert J. Ewart, Michael Barnes, Alexander A. Schekochihin | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09531v1) |
-| The PICO-40L detector |  PICO Collaboration, E. Adams, B. Ali, R. Anderson-Dornan, D. J. Auty, E. Behnke, M. Bai, M. Bressler, B. Broerman, G. Cao, W. C. Chen, U. Chowdhury, K. Clark, J. I. Collar, J. Corbett, C. B. Coutu, D. Cranshaw, M. Crisler, C. E. Dahl, M. Das, S. Fallows, R. Filgas, A. García-Viltres, C. Gaudreau, F. Girard, G. Giroux, P. Grylls, C. Hardy, O. Harris, H. Hawley-Herrera, R. Hill, T. Hillier, C. B. Krauss, M. Laurin, I. Lawson, A. Leblanc, H. Leng, I. Levine, Q. Malin, A. Mathewson, D. Maurya, S. Meister, V. Monette, C. Moore, R. Neilson, A. J. Noble, H. Nozard, A. Ortega, S. Pal, M. -C. Piro, A. Plante, S. Priya, M. Rangen, C. Rethmeier, M. Robert, A. E. Robinson, J. Savoie, S. J. Sekula, N. Starinski, I. Štekl, T. Sullivan, M. Tripathi, E. Vázquez-Jáuregui, E. Weima, U. Wichoski, W. Woodley | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09517v1) |
-| Constraints on Cosmic-Rays and the MeV Emission from Jupiter's Atmosphere | Dimitris Tsatsis, Thomas Siegert, Volodymyr Savchenko, Saurabh Mittal, Laura Eisenberger, Mika A. Gelowicz, Rudi Reinhardt, Manja L. Zimmerer, Tristan Bouchet, Tomohiko Oka, Manuel R. H. W. Skalka | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09488v1) |
-| Stimulated Axion Decay around Primordial Black Holes and the Diffuse Radio Background | Ki-Young Choi, Junghoon Joh, Kenji Kadota | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09132v1) |
-| Probing Dark Matter via the Migdal Effect in LUX-ZEPLIN Data | Yang Yu, Lei Feng | arXiv | 2026-11-06 | [Link](http://arxiv.org/abs/2611.09106v2) |
 
