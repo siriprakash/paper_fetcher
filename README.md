@@ -1,4 +1,4 @@
-# Research Paper Digest - 2026.12.04
+# Research Paper Digest - 2026.12.05
 
 This document summarizes recent research papers based on your specified keywords.
 
@@ -172,8 +172,8 @@ This document summarizes recent research papers based on your specified keywords
 | Higgs-portal dark matter beyond kinetic equilibrium | Giorgio Arcadi, Michele Benaco, Mattia Di Mauro, Sami Nurmi, Kimmo Tuominen | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28230v1) |
 | Scotogenic dark matter from gauged $L_μ+L_τ$ | J. Echeverria-Puentes, Sergey Kovalenko, Pablo San Martin Sartori, Carlos A. Vaquera-Araujo, Yoxara Villamizar, Jilberto Zamora Saa | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28223v1) |
 | WIMPs as FIMPs: the Inert Doublet Model and low-temperature reheating | Geneviève Bélanger, Nicolás Bernal, Andreas Goudelis, Alexander Pukhov, Thomas Reggio | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28217v1) |
-| Resolved internal dynamics of a globular cluster candidate in a cosmological simulation at cosmic dawn | Raffaele Pascale, Francesco Calura, Enrico Vesperini, Alessandro della Croce, Joakim Rosdahl, Alessandro Lupi | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28212v1) |
 | Revealing Dark Matter in the Dark-Electron Rate of Xenon Detectors | Lillian Santos-Olmsted, Rebecca K. Leane, Carlos Blanco, John F. Beacom | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28211v1) |
+| Resolved internal dynamics of a globular cluster candidate in a cosmological simulation at cosmic dawn | Raffaele Pascale, Francesco Calura, Enrico Vesperini, Alessandro della Croce, Joakim Rosdahl, Alessandro Lupi | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.28212v1) |
 | Probing Compressed Dark Sectors at a Muon Collider through Dilepton Signatures and Machine Learning | Mohamed Belfkir, Ayoub Hmissou, Larbi Rahili | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.27518v1) |
 | Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos | Meiwen Yang, Daneng Yang, Siyuan Hou, Yi-Ying Wang, Yiping Shu, Yue-Lin Sming Tsai | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.27249v1) |
 | Fast and accurate large-volume Lyman-$α$ forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO | Bhaskar Arya, Soumak Maitra, Shadab Alam | arXiv | 2026-11-20 | [Link](http://arxiv.org/abs/2611.27151v1) |
