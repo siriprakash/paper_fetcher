@@ -1,4 +1,4 @@
-# Research Paper Digest - 2026.12.18
+# Research Paper Digest - 2026.12.19
 
 This document summarizes recent research papers based on your specified keywords.
 
@@ -13,6 +13,10 @@ This document summarizes recent research papers based on your specified keywords
 
 | Title | Authors | Source | Published | Link |
 | --- | --- | --- | --- | --- |
+| Seeding the First Galaxies through Primordial Black Hole Clustering | Wei-Xiang Feng, Florian Kühnel | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.29289v1) |
+| Unifying flavor hierarchies, neutrino masses, and dark matter | N. T. Duy, A. E. Cárcamo Hernández, D. T. Binh, Do Thi Ha, Duong Van Loi | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.28731v1) |
+| TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton | Jie Sheng, Salvador Urrea, Tsutomu T. Yanagida | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.28640v1) |
+| Exploring the creation of new particles at the ILC within the framework of the Einstein-Cartan portal | Sherif Elgammal | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.28633v1) |
 | A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model | Rameswar Sahu | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.28295v1) |
 | A fast and accurate generator of high-resolution halo catalogues across cosmologies | Yao Zhang, Shivam Pandey, Matthew Ho, Francisco Villaescusa-Navarro, Benjamin D. Wandelt | arXiv | 2026-12-17 | [Link](http://arxiv.org/abs/2612.27752v1) |
 | Black holes in dark matter halos: what a spinning particle sees | Sergio Bravo Medina, Nelson Velandia S. J | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27510v1) |
@@ -28,6 +32,7 @@ This document summarizes recent research papers based on your specified keywords
 | High-redshift cosmic voids traced by DESI quasars: Statistical and CMB lensing analysis | Martín G. Richarte, Diego G. Lambas, Andrés N. Ruiz, Facundo Toscano | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27141v1) |
 | Alternative Force Splittings for Cosmological Tree-Particle-Mesh Simulations | Timon Thomas | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27139v1) |
 | Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario | Jinheung Kim, Xu Deng, Jeong Han Kim, Pyungwon Ko, Jinmian Li | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27135v1) |
+| VelPCA: a new method for stellar-stream detection using spatial PCA and local velocity coherence | Harsh Singh | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.28555v1) |
 | SpecOrbit: Schwarzschild modelling of integral-field spectroscopic data. A pilot study of barred MaNGA galaxies | Sergey Khoperskov, Davor Krajnović, Jakob C. Walcher, Glenn van de Ven | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.26830v1) |
 | A joint dynamical solution for the Galactic potential, bar pattern speed and solar parameters from Gaia DR4 | Sergey Khoperskov, Georges Kordopatis, Glenn van de Ven, Matthias Steinmetz | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.26826v1) |
 | Unsuppressed Capture of Dark Matter Waves into Weakly Bound Gravitational States | Bin Xu | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.26346v1) |
@@ -308,9 +313,4 @@ This document summarizes recent research papers based on your specified keywords
 | How Effective are Effective Constraints on Sub-GeV Dark Matter? | Neal P. Avis Kozar, Christopher Cappiello, Melissa D. Diamond, Aaron C. Vincent | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.35101v1) |
 | Constraining the Nature of Dark Matter Subhalos with Lensed Gravitational Waves | Luka Vujeva, Maddalena Reggio, Jose María Ezquiaga, Maya Silverman, Sarah Pearson | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.35102v1) |
 | Ultralight Dark Matter Profiles near Planets and Stars | Martin Bauer, Ekrem Demiray, Alexander Eberhart, Harry Graham | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.35096v1) |
-| Supercooled Quality Axions | Disha Bandyopadhyay, Debasish Borah, Sounak Dutta, Dhruv Ringe | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.35095v2) |
-| KEBBABS: Kilometric Enhanced Balloon-Baseline for Axion Birefringence Search | Tommaso Feri, Silvia Gasparotto | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.34927v1) |
-| Letter of Intent: AN Underground Belayed In-Shaft (ANUBIS) detector |  ANUBIS Collaboration | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.34882v1) |
-| Probing Ultralight Dark Matter at the Electroweak Scale | Martin Bauer, Sreemanti Chakraborti | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.34808v1) |
-| State of the UNIONS: Four Milky Way companions discovered in a systematic search for northern Local Group satellites | Simon E. T. Smith, Alan W. McConnachie, Thomas de Boer, Ken C. Chambers, Stephen Gwyn, Hendrik Hildebrandt, Jaclyn Jensen, Eugene Magnier, Nicolas F. Martin, Akshara Viswanathan, Shiyang Zhang | arXiv | 2026-11-25 | [Link](http://arxiv.org/abs/2611.34775v1) |
 
