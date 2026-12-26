@@ -1,4 +1,4 @@
-# Research Paper Digest - 2026.12.25
+# Research Paper Digest - 2026.12.26
 
 This document summarizes recent research papers based on your specified keywords.
 
@@ -120,8 +120,8 @@ This document summarizes recent research papers based on your specified keywords
 | Neutrino masses from inelastic dark matter in light of LZ | David McKeen, John N. Ng, Douglas Tuckler, Martha Ulloa | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27388v1) |
 | CMB lensing by cosmic voids derived from the distribution of rich clusters | Facundo Toscano, Franco M. Caporaso, Diego Garcia Lambas, Andrés N. Ruiz, Martín Makler, Gabriela A. Marques, Martín de los Rios | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27365v1) |
 | Coleman-Weinberg Dark Energy | Aleksandr Chatrchyan, Florian Niedermann, Martin S. Sloth | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27355v1) |
-| Dark matter self-interactions from quantum forces | Steven Ferrante, Maxim Perelstein, Chinhsan Sieng, Bingrong Yu | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27337v1) |
 | Dark Matter from a Second-Order Phase Transition | Edward W. Kolb, Gio Leone, Sarunas Verner | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27342v1) |
+| Dark matter self-interactions from quantum forces | Steven Ferrante, Maxim Perelstein, Chinhsan Sieng, Bingrong Yu | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27337v1) |
 | Missing Five-Point Conditions in Higgs-Portal Dark Matter from Tree-Level Unitarity | Jaehoon Jeong, Pyungwon Ko, Yu-Hui Zheng | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27345v1) |
 | A dark matter halo in NGC 6397? The role of tides and stellar distances | Tariq Yasin, Gary A. Mamon, Eduardo Vitral | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27219v1) |
 | High-redshift cosmic voids traced by DESI quasars: Statistical and CMB lensing analysis | Martín G. Richarte, Diego G. Lambas, Andrés N. Ruiz, Facundo Toscano | arXiv | 2026-12-16 | [Link](http://arxiv.org/abs/2612.27141v1) |
